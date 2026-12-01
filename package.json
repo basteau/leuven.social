@@ -37,25 +37,25 @@
     "prepare": "git config core.hooksPath .githooks || true"
   },
   "dependencies": {
-    "@portable/binary": "^0.1.0",
+    "@portable/binary": "^0.1.1",
     "@portable/compress": "^0.1.0",
-    "@portable/log": "^0.1.0",
+    "@portable/log": "^0.1.1",
     "@portable/rate-limit": "^0.1.0",
-    "@portable/websockets": "^0.1.0",
-    "better-auth": "~1.7.18",
+    "@portable/websockets": "^0.3.0",
+    "better-auth": "~1.7.28",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "three": "^0.187.0"
   },
   "devDependencies": {
     "@portable/png": "^0.1.0",
-    "@types/bun": "^1.4.4",
-    "@types/react": "^19.3.0",
+    "@types/bun": "^1.4.5",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@types/three": "^0.187.0",
-    "@vitejs/plugin-react": "^6.1.2",
-    "agent-browser": "0.41.0",
-    "oxlint": "^1.90.0",
-    "vite": "^8.3.5"
+    "@vitejs/plugin-react": "^6.3.0",
+    "agent-browser": "0.45.0",
+    "oxlint": "^1.95.0",
+    "vite": "^8.4.0"
   }
 }
